@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+*.pdf
+final_reports/
+evidence/
+logs/
+config/credentials.yaml
+config/api_auth.yaml

@@ -1,0 +1,8 @@
+users:
+  reviewer:
+    password: "review123"
+    role: "REVIEWER"
+
+  auditor:
+    password: "Orsac@8895"
+    role: "AUDITOR"

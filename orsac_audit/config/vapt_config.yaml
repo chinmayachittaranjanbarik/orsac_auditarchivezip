@@ -1,0 +1,18 @@
+# ORSAC VAPT configuration - safe defaults
+modules:
+  auth_tests: true
+  authorization_tests: true
+  session_tests: true
+  input_tests: true
+  file_tests: true
+  business_tests: true
+  api_auth_tests: true
+  external_wrappers: true
+limits:
+  brute_force_max_attempts: 5
+  brute_force_delay: 1.0
+  sqlmap_timeout: 300
+  request_timeout: 15
+evidence:
+  save_requests: true
+  save_responses: true

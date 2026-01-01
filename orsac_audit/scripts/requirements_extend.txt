@@ -1,0 +1,11 @@
+requests
+pyyaml
+python-docx
+reportlab
+PyPDF2
+beautifulsoup4
+lxml
+selenium
+playwright
+pillow
+cryptography
